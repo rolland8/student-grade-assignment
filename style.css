@@ -1,0 +1,44 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+
+
+
+.head-container{
+    background-color: yellowgreen;
+    border: 1px solid yellowgreen;
+    border-radius: 10px;
+    width: 50%;
+    height: 70vh;
+    margin: 50px 50px 50px 200px ;
+}
+.h1{
+    padding: 60px 0px 0px 80px;
+}
+.content{
+     margin: 50px 50px 50px 80px ;
+}
+.content p{
+    font-size: 20px;
+     margin: 50px 50px 10px 0px ;
+}
+.content  input{
+    background-color: blanchedalmond;
+    border-radius: 8px;
+    width: 30%;
+    height: 6vh;
+
+     margin: 0px 50px 50px 0px ;
+}
+.content  button{
+    background-color: blanchedalmond;
+    border-radius: 8px;
+    width: 15%;
+    height: 6vh;
+
+     margin: 0px 50px 50px 0px ;
+}
